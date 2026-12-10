@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Powder Day Planner</title>
 <style>
-  :root { --ink:#16302b; --pine:#1f5c4d; --snow:#f5f8f7; --line:#cfdcd8; --soft:#e5efec; --muted:#50645f; }
+  :root { --ink:#16302b; --pine:#1f5c4d; --snow:#fbf6ec; --line:#cfdcd8; --soft:#eee5d6; --muted:#50645f; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--snow); color:var(--ink); font:17px/1.5 "Avenir Next","Segoe UI",Arial,sans-serif; }
   header { background:var(--ink); color:#fff; padding:20px 24px 44px; clip-path:polygon(0 0,100% 0,100% 72%,0 100%); }
@@ -14,12 +14,12 @@
   h1 { font-size:clamp(32px,7vw,48px); line-height:1.1; margin:26px 0 6px; }
   header p { margin:0 0 26px; color:#dcebe7; }
   [role=tablist] { display:flex; flex-wrap:wrap; gap:8px; margin:24px 0; }
-  [role=tab] { font:inherit; font-weight:600; padding:10px 18px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); cursor:pointer; }
+  [role=tab] { font:inherit; font-weight:600; padding:10px 18px; border:1px solid var(--line); border-radius:8px; background:#fffaf0; color:var(--ink); cursor:pointer; }
   [role=tab][aria-selected=true] { background:var(--pine); border-color:var(--pine); color:#fff; }
   :focus-visible { outline:3px solid #e0912f; outline-offset:2px; }
   .fields { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:16px; }
   label span { display:block; font-weight:600; margin-bottom:4px; }
-  input[type=number], select { width:100%; font:inherit; padding:9px 10px; border:1px solid #8ea59f; border-radius:8px; background:#fff; color:var(--ink); }
+  input[type=number], select { width:100%; font:inherit; padding:9px 10px; border:1px solid #8ea59f; border-radius:8px; background:#fffaf0; color:var(--ink); }
   .out { background:var(--soft); border-radius:12px; padding:22px; margin:24px 0; }
   .big { font-size:30px; font-weight:700; margin:0 0 12px; line-height:1.2; }
   dl { display:grid; grid-template-columns:max-content 1fr; gap:6px 20px; margin:0; }

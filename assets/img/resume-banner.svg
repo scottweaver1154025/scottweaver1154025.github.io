@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 900" role="img" aria-labelledby="title desc">
+  <title id="title">BYU and Chick-fil-A</title>
+  <desc id="desc">An original illustration of a blue Y emblem beside a Chick-fil-A restaurant.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#6b9bc3"/>
+      <stop offset="1" stop-color="#d8e6e9"/>
+    </linearGradient>
+    <linearGradient id="mountain" x2="0" y2="1">
+      <stop stop-color="#526d7a"/>
+      <stop offset="1" stop-color="#263d4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="2000" height="900" fill="url(#sky)"/>
+  <circle cx="1650" cy="170" r="95" fill="#f3d795" opacity=".85"/>
+  <path d="M0 560 260 320l170 155 250-270 280 326 230-214 210 246 220-310 380 342v305H0z" fill="url(#mountain)"/>
+  <path d="m430 475 250-270 145 169-101-44-44 36-49-33-57 46-45-21zM1348 563l220-310 190 171-82-32-52 35-61-28-46 37-54-16z" fill="#e9f0ee"/>
+  <path d="M0 650q360-80 700 8t650-5q330-80 650 12v235H0z" fill="#738d71"/>
+  <path d="M0 730q450-100 800 2t1200-16v184H0z" fill="#526f5a"/>
+  <g transform="translate(270 275)">
+    <circle cx="190" cy="190" r="180" fill="#003a70"/>
+    <circle cx="190" cy="190" r="162" fill="none" stroke="#fff" stroke-width="8" opacity=".8"/>
+    <path d="M82 98h85l23 76 24-76h85l-67 164v79h-83v-79z" fill="#fff"/>
+  </g>
+  <g transform="translate(1040 475)">
+    <path d="M0 150 280 0l420 148v55H0z" fill="#b9c9c7"/>
+    <path d="M48 182h630v210H48z" fill="#f2eee2"/>
+    <path d="M0 392h728v35H0z" fill="#344c56"/>
+    <path d="M120 226h156v166H120zM320 226h155v166H320z" fill="#83b0bd"/>
+    <path d="M501 239h145v153H501z" fill="#d3e2e0"/>
+    <path d="M130 236h136v13H130zM330 236h135v13H330z" fill="#fff" opacity=".8"/>
+    <rect x="247" y="52" width="310" height="83" rx="8" fill="#fff"/>
+    <text x="402" y="106" text-anchor="middle" fill="#b30824" font-family="Arial, sans-serif" font-size="38" font-weight="700">Chick-fil-A</text>
+    <path d="M80 427h560l85 150H0z" fill="#535f61"/>
+    <path d="M90 457h515" stroke="#fff" stroke-width="6" stroke-dasharray="30 26" opacity=".85"/>
+    <path d="M650 250h30v105h-30z" fill="#b30824"/>
+  </g>
+  <g fill="#203c45" opacity=".8">
+    <path d="M900 760h24v105h-24zM870 800h84v18h-84z"/>
+    <path d="M1900 720h20v140h-20zM1870 764h80v17h-80z"/>
+  </g>
+</svg>

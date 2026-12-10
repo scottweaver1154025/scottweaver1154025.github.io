@@ -2,7 +2,7 @@
 
 body {
     margin: 0;
-    background-color: #f5f8f7;
+    background-color: #fbf6ec;
     color: #16302b;
     font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
     font-size: 18px;
@@ -62,7 +62,7 @@ a:hover {
     max-width: 860px;
     margin: 32px auto;
     padding: 24px 32px;
-    background-color: #ffffff;
+    background-color: #fffaf0;
     border: 1px solid #cfdcd8;
     border-radius: 12px;
 }
@@ -76,7 +76,9 @@ a:hover {
 .section img {
     display: block;
     width: 100%;
+    max-width: 450px;
     height: auto;
+    margin: 0 auto;
     border-radius: 8px;
 }
 

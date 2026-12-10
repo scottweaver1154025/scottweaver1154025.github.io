@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 900" role="img" aria-labelledby="title desc">
+  <title id="title">The drive from Las Vegas to BYU</title>
+  <desc id="desc">An illustrated desert highway from the Las Vegas skyline toward a BYU Y emblem and the Wasatch Mountains, with a car driving toward Provo.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#203d69"/>
+      <stop offset=".58" stop-color="#e89c78"/>
+      <stop offset="1" stop-color="#f4d5a2"/>
+    </linearGradient>
+    <linearGradient id="hills" x2="0" y2="1">
+      <stop stop-color="#9a715f"/>
+      <stop offset="1" stop-color="#544c50"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .car { animation: drive 10s ease-in-out forwards; }
+    @keyframes drive { from { transform: translate(0, 0); } to { transform: translate(1200px, 54px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .car { animation: none; transform: translate(1200px, 54px); }
+    }
+  </style>
+  <rect width="2000" height="900" fill="url(#sky)"/>
+  <circle cx="1000" cy="340" r="105" fill="#ffe2a1" opacity=".8"/>
+  <path d="M0 570 160 500 300 550 460 485 630 570 810 505 980 565 1160 465 1340 560 1510 440 1700 555 1860 490 2000 540v360H0z" fill="url(#hills)"/>
+  <path d="m1080 558 245-302 180 214-100-61-64 38-54-49-69 45-52-30zM1435 550l266-342 214 263-116-69-67 42-69-55-77 52-59-33z" fill="#e7edf0"/>
+  <path d="M0 630q320-90 650 0t670-5q340-110 680 0v275H0z" fill="#765e50"/>
+  <path d="M0 720q360-85 720 0t680-4q300-72 600 10v174H0z" fill="#514b48"/>
+  <g fill="#202238">
+    <path d="M95 585V425h75v160zM180 585V365h82v220zM274 585V455h65v130zM350 585V320h90v265zM452 585V405h70v180zM535 585V470h92v115z"/>
+    <path d="M194 384h54v14h-54zM365 342h60v13h-60z"/>
+  </g>
+  <g fill="#ffd47a">
+    <path d="M207 424h11v18h-11zM231 424h11v18h-11zM374 380h12v18h-12zM399 380h12v18h-12zM372 420h12v18h-12zM399 420h12v18h-12z"/>
+  </g>
+  <text x="355" y="620" text-anchor="middle" fill="#fff1d2" font-family="Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="5">LAS VEGAS</text>
+  <path d="M0 748q420-56 835 2t1165-8" fill="none" stroke="#262b31" stroke-width="126"/>
+  <path d="M0 748q420-56 835 2t1165-8" fill="none" stroke="#f4dfae" stroke-width="5" stroke-dasharray="48 38" opacity=".9"/>
+  <g transform="translate(1715 390)">
+    <circle cx="100" cy="100" r="94" fill="#003a70"/>
+    <circle cx="100" cy="100" r="82" fill="none" stroke="#fff" stroke-width="5" opacity=".8"/>
+    <path d="M51 53h38l11 35 12-35h38l-31 77v38H82v-38z" fill="#fff"/>
+    <text x="100" y="225" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="3">BYU</text>
+    <text x="100" y="258" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="19" letter-spacing="2">PROVO, UTAH</text>
+  </g>
+  <g transform="translate(330 614)">
+    <g class="car">
+      <path d="M15 49 34 15q5-9 18-9h56q12 0 20 10l25 33 21 9v35H0V62z" fill="#d8473e" stroke="#762f32" stroke-width="5" stroke-linejoin="round"/>
+      <path d="m45 17-17 30h43V12H53q-5 0-8 5zM78 12v35h42l-21-29q-3-6-10-6z" fill="#b9dbe4"/>
+      <path d="M9 61h150v16H9z" fill="#f3bd55"/>
+      <circle cx="40" cy="91" r="17" fill="#242b33"/><circle cx="40" cy="91" r="7" fill="#d6d9d7"/>
+      <circle cx="132" cy="91" r="17" fill="#242b33"/><circle cx="132" cy="91" r="7" fill="#d6d9d7"/>
+    </g>
+  </g>
+</svg>

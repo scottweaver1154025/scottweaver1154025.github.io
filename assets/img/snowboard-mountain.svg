@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Snowy mountains under a winter sky with a snowboarder carving down the slope">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9cc9e6"/>
+      <stop offset="1" stop-color="#e3f1f8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#sky)"/>
+  <circle cx="660" cy="80" r="38" fill="#fff6d6"/>
+  <polygon points="0,300 160,120 290,260 420,90 600,280 720,170 800,230 800,400 0,400" fill="#7d97a6"/>
+  <polygon points="160,120 205,170 180,165 160,185 140,160 120,168" fill="#ffffff"/>
+  <polygon points="420,90 470,150 440,140 420,165 400,140 372,148" fill="#ffffff"/>
+  <polygon points="720,170 750,205 730,200 718,212 704,198" fill="#ffffff"/>
+  <path d="M0,330 C180,250 360,270 520,300 C640,322 720,300 800,280 L800,400 L0,400 Z" fill="#ffffff"/>
+  <g fill="#1f5c4d">
+    <polygon points="70,330 85,290 100,330"/>
+    <polygon points="95,335 112,285 129,335"/>
+    <polygon points="690,315 704,280 718,315"/>
+    <polygon points="715,312 731,272 747,312"/>
+  </g>
+  <path d="M250,352 C320,330 360,345 410,318" stroke="#cfdcd8" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <g transform="translate(420,300) rotate(-14)">
+    <rect x="-34" y="12" width="68" height="8" rx="4" fill="#e0912f"/>
+    <rect x="-6" y="-26" width="14" height="30" rx="6" fill="#16302b"/>
+    <line x1="-2" y1="2" x2="-14" y2="13" stroke="#16302b" stroke-width="7" stroke-linecap="round"/>
+    <line x1="6" y1="2" x2="16" y2="13" stroke="#16302b" stroke-width="7" stroke-linecap="round"/>
+    <line x1="-4" y1="-20" x2="-24" y2="-8" stroke="#16302b" stroke-width="6" stroke-linecap="round"/>
+    <line x1="6" y1="-20" x2="26" y2="-28" stroke="#16302b" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="1" cy="-35" r="8" fill="#c0392b"/>
+  </g>
+</svg>
